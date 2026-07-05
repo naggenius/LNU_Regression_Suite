@@ -1,0 +1,87 @@
+{
+  "customerNumber": "123456",
+  "caseNumber": "CASE-123456",
+  "coversheet": {
+    "enrollmentType": "New Business",
+    "groupName": "Test Group Automation",
+    "effectiveDate": "07/01/2026",
+    "departmentsRequired": "no",
+    "division": "0001",
+    "classCode": "0001",
+    "classDescription": "Default Class"
+  },
+  "customer": {
+    "caseNumber": "CASE-123456",
+    "customerStatusCode": "A",
+    "structureStatusCode": "A",
+    "billingStatusCode": "A",
+    "caseEffectiveDate": "2024-01-01",
+    "customerName": "Fixture Group"
+  },
+  "structure": {
+    "experiences": [
+      {
+        "experienceNumber": "E1",
+        "experienceName": "Fixture Experience",
+        "experienceStatus": "A",
+        "reports": [
+          {
+            "reportNumber": "R1",
+            "reportStatus": "A",
+            "subCodes": [
+              {
+                "subCode": "SC1",
+                "subCodeStatus": "A",
+                "claimBranches": [
+                  {
+                    "claimBranchCode": "CB1",
+                    "claimBranchName": "Fixture Branch",
+                    "claimBranchStatus": "A",
+                    "planStruct": [
+                      {
+                        "productName": "Dental",
+                        "planStatus": "A",
+                        "dhmoStateCode": "",
+                        "benefitCode": "",
+                        "multipleVisionOption": "N",
+                        "experienceNumber": "E1",
+                        "reportNumber": "R1"
+                      },
+                      {
+                        "productName": "Vision",
+                        "planStatus": "A",
+                        "dhmoStateCode": "",
+                        "benefitCode": "",
+                        "multipleVisionOption": "N",
+                        "experienceNumber": "E1",
+                        "reportNumber": "R1"
+                      },
+                      {
+                        "productName": "STD",
+                        "planStatus": "A",
+                        "dhmoStateCode": "",
+                        "benefitCode": "",
+                        "multipleVisionOption": "N",
+                        "experienceNumber": "E1",
+                        "reportNumber": "R1"
+                      },
+                      {
+                        "productName": "LTD",
+                        "planStatus": "A",
+                        "dhmoStateCode": "",
+                        "benefitCode": "",
+                        "multipleVisionOption": "N",
+                        "experienceNumber": "E1",
+                        "reportNumber": "R1"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
